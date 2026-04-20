@@ -1,0 +1,171 @@
+.menubar {
+  position: relative;
+  padding: 5px;
+  background-color: black;
+
+}
+body {
+  background-color: #ff0000;
+}
+.menubar ul li{
+    text-decoration: none;
+    display: inline;
+    margin: 0px;
+    padding: 0px;
+    height: 45px;
+}
+.menubar ul{
+    background-color: black;
+    color: white;
+}
+#mh{
+    font-size: 200%;
+    padding-right: 50px;
+    padding-left: 50px;
+}
+h1{
+    font-size: 400%;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-family: 'Arial Black', Arial, sans-serif;
+}
+h2{
+    font-size: 200%;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-family: 'Arial', Arial, sans-serif;
+}
+#hm{
+    font-size: 200%;
+    padding-right: 50px;
+    padding-left: 50px;
+}
+ #cr{
+    font-size: 200%;
+    padding-right: 50px;
+    padding-left: 50px;
+}
+ #sv{
+    font-size: 200%;
+    padding-right: 50px;
+    padding-left: 50px;
+}
+#fa{
+    font-size: 200%;
+    padding-right: 50px;
+    padding-left: 50px;
+}
+#mnu{
+    font-size: 200%;
+    padding-right: 300px;
+    /* padding-left: 300px; */
+}
+.menubar a:link, a:visited{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    display: inline-block;
+    transition: transform 0.4s ease;
+}
+.menubar a:hover{
+    text-decoration: none;
+    color:rgb(254, 0, 0);
+    transform: scale(1.1);
+}
+#toparea a:hover{
+  font-size: 100%;
+}
+    #toparea{
+        font-size: 30px;
+        font-weight: bold;
+      }
+#toparea{
+    display: inline-block;
+    transition: transform 0.4s ease;
+}
+#toparea:hover{
+    transform: scale(1.0);
+}
+    
+    img{
+        width: 70px;
+        height: 70px;
+        margin-right: 10px;
+    }    
+    
+    video {
+      width: 1200px;
+      height: 1000px;
+      display: block;
+      margin: 100px auto;
+      max-width: 500%;
+    }
+/* .btn {
+  margin: 5px;
+  background-color: blueviolet;
+  border-color: red;
+}
+.btn:hover {
+  background-color: darkviolet;
+}
+.map {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+  border: 3px solid black;
+  border-radius: 15px;
+  padding: 10px;
+}
+.menubar .menuicon {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  cursor: pointer;
+  border-radius: 0.35rem;
+  padding: 0.2rem;
+}
+.menubar ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  gap: 4rem;
+  padding: 0;
+  margin: 0;
+}
+.menubar li {
+  margin: 0;
+  padding: 0.5rem 1rem;
+  font-size: 25px;
+  cursor: pointer;
+}
+.menuicon svg{
+    flex-direction: row;
+    justify-content: right;
+    align-items: center;
+    gap: 4rem;
+    margin: 0px;
+}
+li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding:10px;         
+  font-weight: bold     ;
+}   
+.glyphicon,
+.glyphicon.gi-2x {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  margin-right: 0.5rem;
+}
+.hm{
+    font-size: 200%;
+    padding-left: 50px;
+    padding-right: 50px;
+
+} */
+
